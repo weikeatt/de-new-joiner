@@ -71,7 +71,7 @@ Use the format `feature/<short-description>` or `bugfix/<short-description>`
 Git changes 
 -> git stash 
 -> git pull 
--> git stash pop 
+-> git stash pop / git stash apply
 -> git commit 
 -> git push 
 -> PR to remote stable branch (master)
