@@ -28,7 +28,7 @@ Welcome to the team! Follow these steps to set up your development environment o
 
 ---
 
-### Step 3: Configure myTNB Mobile Application Codebase
+### Step 3: Setup myTNB Mobile Application Codebase
 
 1. Clone the ADO repository [EYMY_TNB - Repos](https://dev.azure.com/EYGS2/_git/EYMY_TNB) in your laptop's local folder. 
     > ❗ **Important: Do not clone in folders that are backed up by OneDrive.**    
