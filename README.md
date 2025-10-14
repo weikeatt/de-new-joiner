@@ -30,7 +30,7 @@ Welcome to the team! Follow these steps to set up your development environment o
 
 ### Step 3: Setup myTNB Mobile Application Codebase
 
-1. Clone the ADO repository [EYMY_TNB - Repos](https://dev.azure.com/EYGS2/_git/EYMY_TNB) in your laptop's local folder. 
+1. Clone the ADO repository in your laptop's local folder. 
     > ❗ **Important: Do not clone in folders that are backed up by OneDrive.**    
     > ✅ **Tip:** If PAT is requested, generate Git Credential in ADO. Store your Git Credential securely (**do not save it in your Teams chat**, as messages there are cleared after a month). Then, paste the password into the required field.
 
@@ -57,7 +57,7 @@ Welcome to the team! Follow these steps to set up your development environment o
 8. Go to Build > Rebuild Solution to test if the solution can be built successfully.
     > ✅ **Tips:** 
     > - To resolve error **"xcodebuild is not currently supported on this platform. Please build this project on a macOS machine."**, right click **MyDID.Binding.IOS**, click **Unload Project** and clean solution.
-    > - To resolve error with "binding", right click **MyDID.Binding.Android**, click **Rebuild** and start build solution.
+    > - To resolve error with **"System.NullReferenceException: Object reference not set to an instance of an object. "**, right click **MyDID.Binding.Android**, click **Rebuild** and start build solution.
 
 ---
 
